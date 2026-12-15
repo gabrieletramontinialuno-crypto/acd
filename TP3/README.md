@@ -1,6 +1,6 @@
 # TP3 — Árvore de Prefixos (Trie) e Busca em Dicionário
 
-Este trabalho prático implementa uma estrutura de dados **Trie (Árvore de Prefixos)** em Java para armazenamento eficiente, consulta rápida e autocompletar de palavras a partir de uma base lexical extensa.
+Este trabalho prático implementa uma estrutura de dados **Trie (Árvore de Prefixos)** em Java para consultar um dicionário de palavras em inglês e verificar corretude ortográfica.
 
 ---
 
