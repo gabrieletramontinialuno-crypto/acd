@@ -30,3 +30,13 @@ O projeto contempla 11 algoritmos clássicos de ordenação, divididos entre mé
 1. **Compilar todos os arquivos da pasta:**
    ```bash
    javac *.java
+
+2. **Executar os testes de corretude:**
+   ```bash
+   java TestesOrdenacao
+
+3. **Rodar o experimento completo e gerar análise/gráficos:**
+   ```bash
+   java Experimento
+   java AnaliseResultados
+   java Graficos
