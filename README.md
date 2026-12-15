@@ -2,6 +2,9 @@
 
 Repositório dedicado às atividades práticas, implementações de estruturas de dados e análises de desempenho desenvolvidas na disciplina de **Algoritmos e Complexidade de Dados (ACD)** em Java.
 
+# Autoras:
+* Gabriele Tramontini
+* Júlia Ribeiro
 ---
 
 ## 📁 Estrutura do Repositório
