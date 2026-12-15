@@ -36,3 +36,13 @@ Este trabalho prático consiste na implementação de uma biblioteca completa pa
 1. **Compilar o projeto:**
    ```bash
    javac *.java
+
+2. **Executar a aplicação principal:**
+   ```bash
+   java Main
+   
+3. **Executar testes de corretude ou experimentos:**
+   ```bash
+   java TesteCorretude
+   java Experimento
+   java GeradorBoxplot
